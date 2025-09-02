@@ -1,0 +1,37 @@
+body {
+  margin: 0;
+  font-family: Verdana, sans-serif;
+  background: #f0f8ff;
+  color: #222;
+}
+
+main {
+  display: grid;
+  gap: 25px;
+  padding: 30px;
+  max-width: 1000px;
+}
+
+div{
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+}
+
+img {
+  width: 410px;
+  max-width: 180px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+}
+
+h2 {
+  color: #1e1e66;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 15px;
+  color: #333;
+}
